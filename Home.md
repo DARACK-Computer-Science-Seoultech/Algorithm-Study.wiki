@@ -30,6 +30,6 @@
 
 > **📢   [공지사항](https://github.com/DARACK-Computer-Science-Seoultech/Algorithm-Study/wiki/Announcements)** <br/><br/>
 > **📝   [개념 리뷰](https://github.com/DARACK-Computer-Science-Seoultech/Algorithm-Study/wiki/Review)** <br/><br/>
-> **🙄   [스터디 하면서 알게된 점!](https://github.com/dyjoo123/darack_algorithm_study/wiki/Own-Cutting-Edge-Knowledge)** <br/><br/>
+> **🙄   [스터디 하면서 알게된 점!](https://github.com/DARACK-Computer-Science-Seoultech/Algorithm-Study/wiki/Own-Cutting-Edge-Knowledge)** <br/><br/>
 > **💾   [참고 파일](https://github.com/dyjoo123/darack_algorithm_study)** <br/><br/>
 > **✋   기타 게시판 추가하고 싶은 것 이야기해주세요!** <br/><br/>
