@@ -28,7 +28,7 @@
 * 참고로 이 문서들은 마크다운으로 작성하니, 문법 조금만 찾아보는 것도 좋을 것 같습니다! 이 [블로그](https://gist.github.com/ihoneymon/652be052a0727ad59601)를 참조하는 것도 좋은 것 같습니다 ㅎㅎ
 
 
-> **📢   [공지사항](https://github.com/dyjoo123/darack_algorithm_study/wiki/Announcements)** <br/><br/>
+> **📢   [공지사항](https://github.com/DARACK-Computer-Science-Seoultech/Algorithm-Study/wiki/Announcements)** <br/><br/>
 > **📝   [개념 리뷰](https://github.com/dyjoo123/darack_algorithm_study/wiki/Review)** <br/><br/>
 > **🙄   [스터디 하면서 알게된 점!](https://github.com/dyjoo123/darack_algorithm_study/wiki/Own-Cutting-Edge-Knowledge)** <br/><br/>
 > **💾   [참고 파일](https://github.com/dyjoo123/darack_algorithm_study)** <br/><br/>
