@@ -1,0 +1,8 @@
+<h1> 🎁 새로 알게 된 점!  </h1>
+<ul>
+<li><a href="https://github.com/dyjoo123/darack_algorithm_study/wiki/K1.-C-%EC%8B%9C%EA%B0%84%EC%B4%88%EA%B3%BC"> 1. C++ 시간초과 </a></li>
+<li><a href="https://github.com/dyjoo123/darack_algorithm_study/wiki/K2.-%EB%B9%84%ED%8A%B8-%EC%97%B0%EC%82%B0%EC%9E%90%EC%9D%98-%EC%A4%91%EC%9A%94%EC%84%B1"> 2. 비트 연산자의 중요성 </a></li>
+<li><a href="https://github.com/dyjoo123/darack_algorithm_study/wiki/K3.-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EC%84%A4%EC%A0%95%EC%9D%80-%EC%97%AC%EC%9C%A0%EB%A1%AD%EA%B2%8C!"> 3. 메모리 설정은 여유롭게! </a></li>
+<li><a href="https://github.com/dyjoo123/darack_algorithm_study/wiki/K4.-%EB%B2%A1%ED%84%B0-%EC%9B%90%EC%86%8C-%EC%B0%B8%EC%A1%B0"> 4. 벡터 원소 참조 </a></li>
+<li><a href="https://github.com/dyjoo123/darack_algorithm_study/wiki/K5.-stable-sort"> 5. stable sort </a> </li>
+</ul>
