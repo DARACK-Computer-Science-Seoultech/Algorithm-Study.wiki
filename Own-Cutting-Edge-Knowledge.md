@@ -5,4 +5,5 @@
 <li><a href="https://github.com/DARACK-Computer-Science-Seoultech/Algorithm-Study/wiki/K3.-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EC%84%A4%EC%A0%95%EC%9D%80-%EC%97%AC%EC%9C%A0%EB%A1%AD%EA%B2%8C!"> 3. 메모리 설정은 여유롭게! </a></li>
 <li><a href="https://github.com/DARACK-Computer-Science-Seoultech/Algorithm-Study/wiki/K4.-%EB%B2%A1%ED%84%B0-%EC%9B%90%EC%86%8C-%EC%B0%B8%EC%A1%B0"> 4. 벡터 원소 참조 </a></li>
 <li><a href="https://github.com/DARACK-Computer-Science-Seoultech/Algorithm-Study/wiki/K5.-stable-sort"> 5. stable sort </a> </li>
+<li><a href="https://github.com/DARACK-Computer-Science-Seoultech/Algorithm-Study/wiki/K6.-%EB%B2%A1%ED%84%B0-%EB%B3%B5%EC%82%AC"> 6. 벡터 복사 </a></li>
 </ul>
