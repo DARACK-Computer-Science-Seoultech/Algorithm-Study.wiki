@@ -6,4 +6,5 @@
 <li><a href="https://github.com/DARACK-Computer-Science-Seoultech/Algorithm-Study/wiki/K4.-%EB%B2%A1%ED%84%B0-%EC%9B%90%EC%86%8C-%EC%B0%B8%EC%A1%B0"> 4. 벡터 원소 참조 </a></li>
 <li><a href="https://github.com/DARACK-Computer-Science-Seoultech/Algorithm-Study/wiki/K5.-stable-sort"> 5. stable sort </a> </li>
 <li><a href="https://github.com/DARACK-Computer-Science-Seoultech/Algorithm-Study/wiki/K6.-%EB%B2%A1%ED%84%B0-%EB%B3%B5%EC%82%AC"> 6. 벡터 복사 </a></li>
+<li><a href="https://github.com/DARACK-Computer-Science-Seoultech/Algorithm-Study/wiki/K7.-%EB%B0%B1%EC%A4%80%EA%B3%BC-%EB%B9%84%EC%8A%B7%ED%95%9C-%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95"> 7. 백준과 비슷한 환경 구축 </a></li>
 </ul>
