@@ -13,6 +13,6 @@
 
 <h1> 📅 03.29 </h1>
 <ul>
-<li><a href="https://github.com/DARACK-Computer-Science-Seoultech/Algorithm-Study/wiki/R14.-%EC%A0%95%EB%A0%AC"> 14. 동적 계획법 1 </a></li>
+<li><a href="https://github.com/DARACK-Computer-Science-Seoultech/Algorithm-Study/wiki/R14.-%EB%8F%99%EC%A0%81-%EA%B3%84%ED%9A%8D%EB%B2%95-1"> 14. 동적 계획법 1 </a></li>
 <li><a href="https://github.com/DARACK-Computer-Science-Seoultech/Algorithm-Study/R15.-%EB%B0%B1%ED%8A%B8%EB%9E%98%ED%82%B9"> 15. 그리디 알고리즘 </a></li>
 </ul>
