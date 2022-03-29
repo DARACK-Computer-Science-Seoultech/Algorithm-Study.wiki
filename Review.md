@@ -1,6 +1,6 @@
 <h1> 📅 03.14 </h1>
 <ul>
-<li><a href="https://https://github.com/DARACK-Computer-Science-Seoultech/Algorithm-Study/wiki/R0.-STL"> STL </a></li>
+<li><a href="https://github.com/DARACK-Computer-Science-Seoultech/Algorithm-Study/wiki/R0.-STL"> STL </a></li>
 <li><a href="https://github.com/DARACK-Computer-Science-Seoultech/Algorithm-Study/wiki/R9.-%EC%9E%AC%EA%B7%80%ED%95%A8%EC%88%98"> 9. 재귀함수 </a></li>
 <li><a href="https://github.com/DARACK-Computer-Science-Seoultech/Algorithm-Study/wiki/R10.-%EB%B8%8C%EB%A3%A8%ED%8A%B8-%ED%8F%AC%EC%8A%A4"> 10. 브루트 포스 </a></li>
 </ul>
