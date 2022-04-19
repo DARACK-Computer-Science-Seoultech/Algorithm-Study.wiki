@@ -19,7 +19,7 @@
 
 <h1> 📅 04.19 </h1>
 <ul>
-<li><a href=""> 정수론 및 조합론 </a></li>
+<li><a href="https://github.com/DARACK-Computer-Science-Seoultech/Algorithm-Study/wiki/%5B%EC%A0%95%EC%88%98%EB%A1%A0-%EB%B0%8F-%EC%A1%B0%ED%95%A9%EB%A1%A0%5D"> 정수론 및 조합론 </a></li>
 <li><a href=""> 스택 </a></li>
 <li><a href=""> 큐, 덱 </a></li>
 </ul>
