@@ -8,11 +8,17 @@
 <h1> 📅 03.21 </h1>
 <ul>
 <li><a href="https://github.com/DARACK-Computer-Science-Seoultech/Algorithm-Study/wiki/R11.-%EC%A0%95%EB%A0%AC"> 11. 정렬 </a></li>
-<li><a href="https://github.com/DARACK-Computer-Science-Seoultech/Algorithm-Study/wiki/R13.-%EB%B0%B1%ED%8A%B8%EB%9E%98%ED%82%B9"> 13. 백트래킹 </a></li>
+<li><a href="https://github.com/DARACK-Computer-Science-Seoultech/Algorithm-Study/wiki/R14.-%EB%B0%B1%ED%8A%B8%EB%9E%98%ED%82%B9"> 14. 백트래킹 </a></li>
 </ul>
 
 <h1> 📅 03.29 </h1>
 <ul>
-<li><a href="https://github.com/DARACK-Computer-Science-Seoultech/Algorithm-Study/wiki/R14.-%EB%8F%99%EC%A0%81-%EA%B3%84%ED%9A%8D%EB%B2%95-1"> 14. 동적 계획법 1 </a></li>
-<li><a href="https://github.com/DARACK-Computer-Science-Seoultech/Algorithm-Study/wiki/R15.-%EA%B7%B8%EB%A6%AC%EB%94%94-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98"> 15. 그리디 알고리즘 </a></li>
+<li><a href="https://github.com/DARACK-Computer-Science-Seoultech/Algorithm-Study/wiki/R15.-%EB%8F%99%EC%A0%81-%EA%B3%84%ED%9A%8D%EB%B2%95-1"> 15. 동적 계획법 1 </a></li>
+<li><a href="https://github.com/DARACK-Computer-Science-Seoultech/Algorithm-Study/wiki/R17.-%EA%B7%B8%EB%A6%AC%EB%94%94-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98"> 17. 그리디 알고리즘 </a></li>
+</ul>
+
+<h1> 📅 04.19 </h1>
+<ul>
+<li><a href=""> 18. 스택 </a></li>
+<li><a href=""> 19. 큐, 덱 </a></li>
 </ul>
