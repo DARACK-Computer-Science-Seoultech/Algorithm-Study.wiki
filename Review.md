@@ -26,5 +26,5 @@
 <h1> 📅 05.03 </h1>
 <ul>
 <li><a href="https://github.com/DARACK-Computer-Science-Seoultech/Algorithm-Study/wiki/%5B%EC%9D%B4%EB%B6%84-%ED%83%90%EC%83%89%5D"> 이분탐색 </a></li>
-<li><a href=""> BFS, DFS </a></li>
+<li><a href="https://github.com/DARACK-Computer-Science-Seoultech/Algorithm-Study/wiki/%5BBFS,-DFS%5D"> BFS, DFS </a></li>
 </ul>
