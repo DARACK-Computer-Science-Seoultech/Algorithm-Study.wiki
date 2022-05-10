@@ -31,5 +31,5 @@
 
 <h1> 📅 05.10 </h1>
 <ul>
-<li><a href="https://github.com/DARACK-Computer-Science-Seoultech/Algorithm-Study/wiki/%5B%EC%9D%B4%EB%B6%84-%ED%83%90%EC%83%89%5D"> 도전해봅시다! </a></li>
+<li><a href="https://github.com/DARACK-Computer-Science-Seoultech/Algorithm-Study/wiki/%5B%EB%8F%84%EC%A0%84%ED%95%B4%EB%B4%85%EC%8B%9C%EB%8B%A4!%5D"> 도전해봅시다! </a></li>
 </ul>
