@@ -33,3 +33,8 @@
 <ul>
 <li><a href="https://github.com/DARACK-Computer-Science-Seoultech/Algorithm-Study/wiki/%5B%EB%8F%84%EC%A0%84%ED%95%B4%EB%B4%85%EC%8B%9C%EB%8B%A4!%5D"> 도전해봅시다! </a></li>
 </ul>
+
+<h1> 📅 05.10 </h1>
+<ul>
+<li><a href="https://github.com/DARACK-Computer-Science-Seoultech/Algorithm-Study/wiki/%5B%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-%EA%B3%B5%EB%B6%80-%EC%A0%95%EB%A6%AC%5D"> 나의 알고리즘 목표 설정 </a></li>
+</ul>
