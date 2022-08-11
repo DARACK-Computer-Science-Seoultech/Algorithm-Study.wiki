@@ -38,3 +38,8 @@
 <ul>
 <li><a href="https://github.com/DARACK-Computer-Science-Seoultech/Algorithm-Study/wiki/%5B%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-%EA%B3%B5%EB%B6%80-%EC%A0%95%EB%A6%AC%5D"> 나의 알고리즘 목표 설정 </a></li>
 </ul>
+
+<h1> 📅 08.11 </h1>
+<ul>
+<li><a href="https://github.com/DARACK-Computer-Science-Seoultech/Algorithm-Study/wiki/%5B%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-%EA%B3%B5%EB%B6%80-%EC%A0%95%EB%A6%AC%5D"> 크루스칼 알고리즘, 다익스트라 알고리즘, 플로이드 와샬 알고리즘 </a></li>
+</ul>
